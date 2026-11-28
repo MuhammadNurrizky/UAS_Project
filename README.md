@@ -58,3 +58,4 @@ Body generate AI opsional:
 - AI menerima snapshot rencana termasuk catatan, kegiatan, dan fokus. Jangan masukkan data sensitif yang tidak boleh dikirim ke provider. Panggilan AI dilakukan di luar transaksi database; saran disimpan setelah respons berhasil dan tidak otomatis mengubah kegiatan. Saran mencerminkan snapshot saat permintaan, bukan perubahan bersamaan setelahnya.
 - Semua konfigurasi sensitif berasal dari environment variable. Jangan aktifkan logging HTTP wire, header authorization, atau prompt yang berisi data pribadi.
 - API ini belum memiliki autentikasi, otorisasi multi-user, maupun rate limit. Gunakan hanya di lingkungan lokal/tepercaya; tambahkan perlindungan tersebut sebelum dipublikasikan (terutama endpoint AI berbayar).
+.
