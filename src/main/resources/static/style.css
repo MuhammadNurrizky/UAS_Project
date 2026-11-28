@@ -559,3 +559,19 @@ thead { background: var(--primary-soft); }
 
 /* Fokus global */
 a:focus-visible, button:focus-visible { outline: none; box-shadow: var(--ring); }
+[hidden] { display: none !important; }
+.assistant-fab { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; background: var(--primary); color: var(--white); font-weight: 600; text-decoration: none; box-shadow: var(--shadow); }
+.assistant-fab:hover { background: var(--primary-hover); }
+.assistant-panel { position: fixed; right: 24px; bottom: 24px; z-index: 41; width: min(380px, calc(100vw - 48px)); height: min(560px, calc(100vh - 48px)); display: flex; flex-direction: column; gap: var(--s1); padding: var(--s2); background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18); }
+.assistant-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s1); }
+.assistant-head-actions { display: flex; align-items: center; gap: var(--s1); }
+.assistant-head form { margin: 0; }
+.assistant-small { min-height: 32px; padding: 0 10px; font-size: 14px; }
+.assistant-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; padding: 0; }
+.assistant-messages { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: var(--s1); padding-right: 4px; }
+.assistant-messages .chat-message { max-width: 90%; font-size: 15px; }
+.assistant-form { display: flex; gap: var(--s1); align-items: flex-end; margin: 0; }
+.assistant-form textarea { flex: 1; min-width: 0; resize: none; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; }
+.assistant-form .btn { flex: none; }
+.assistant-note { margin: 0; font-size: 12px; }
+@media (max-width: 600px) { .assistant-panel { right: 12px; bottom: 12px; left: 12px; width: auto; height: min(560px, calc(100vh - 24px)); } .assistant-fab { right: 12px; bottom: 12px; } }
